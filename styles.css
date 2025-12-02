@@ -1,0 +1,96 @@
+* {
+    position: relative;
+    margin: 0;
+    padding: 0;
+    font-family: "Outfit", sans-serif;
+}
+
+body {
+    background-color: #F3E5D8;
+}
+
+.container {
+    background-color: #fff;
+    width: 800px;
+    left: 50%;
+    transform: translateX(-50%);
+    margin-top: 140px;
+    margin-bottom: 140px;
+    border-radius: 25px;
+    padding: 25px;
+}
+
+.banner-wrapper {
+    width: 100%;
+}
+
+.banner-wrapper img {
+    width: 100%;
+    border-radius: 25px;
+}
+
+.title {
+    font-family: "Young Serif", serif;
+    color: hsl(24, 5%, 18%);
+    margin-top: 20px;
+}
+
+.description p {
+    margin-top: 20px;
+    color: hsl(30, 10%, 34%);
+}
+
+.prep-time {
+    margin-top: 20px;
+    padding: 25px;
+    background-color: hsl(330, 100%, 98%);
+    border-radius: 20px;
+}
+
+.prep-time h4 {
+    color: hsl(332, 51%, 32%);
+    font-size: 22px;
+}
+
+.prep-time-list {
+    margin-left: 28px;
+    margin-top: 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.prep-time-list-item span {
+    font-weight: bold;
+    color: hsl(24, 5%, 18%);
+    margin-left: 10px;
+    margin-right: 4px;
+}
+
+.prep-time-list-item {
+    color: hsl(30, 10%, 34%);
+}
+
+.ingredients {
+    margin-top: 20px;
+}
+
+.ingredients h3 {
+    color: hsl(14, 45%, 36%);
+    font-size: 26px;
+    font-family: "Young Serif", serif;
+}
+
+.ingredients ul {
+    padding: 25px;
+}
+
+.ingredients li {
+    color: hsl(30, 10%, 34%);
+}
+
+.separator {
+    width: 100%;
+    height: 1px;
+    background-color: hsl(30, 18%, 87%);
+}
